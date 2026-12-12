@@ -1,11 +1,18 @@
-# Synesis
+# Synesis Explorer for VS Code
 
-> **Knowledge engineering in VS Code — the official interface for the Synesis ecosystem.**
+> **Edit, validate and explore Synesis knowledge bases in VS Code.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![VS Code >=1.60](https://img.shields.io/badge/VS%20Code-%3E%3D1.60.0-blue.svg)](https://code.visualstudio.com/)
 
-Synesis turns your qualitative-research project into live, navigable data: bibliographic references, analytical codes, causal relations, and ontology annotations — all derived directly from your template and annotation files, with real-time diagnostics as you type.
+[Synesis](https://synesis-lang.org) is an open declarative language for knowledge produced by people or by AI: you declare your project's rules, and the compiler checks every representation against them and produces traceable structures for analysis, graphs and AI applications.
+
+Synesis Explorer is where people work with that representation directly. It turns a Synesis project
+into live, navigable data: bibliographic references, analytical codes, relations and ontology, with
+the compiler's diagnostics as you type, tree views and a relation graph. It
+works alongside the [assistant](https://github.com/synesis-lang/synesis-skill) and
+[synesis-coder](https://github.com/synesis-lang/synesis-coder): what an AI proposes, you open,
+check and correct here.
 
 ![Full view of the Synesis extension](https://raw.githubusercontent.com/synesis-lang/synesis-vscode/main/images/docs/10_full_view.png)
 
@@ -150,6 +157,23 @@ All under `synesisExplorer.*` (File → Preferences → Settings → "Synesis"):
 - **[Synesis cheatsheet](https://synesis-lang.github.io/synesis-docs/landing/pt/synesis-cheatsheet.html)** — one-page language syntax reference.
 - **[Documentation](https://github.com/synesis-lang/synesis)** — the Synesis language and compiler.
 - Run `synesis init` any time to regenerate a working example project.
+
+---
+
+## Synesis ecosystem
+
+| Module | Role | Repository |
+|---|---|---|
+| Compiler | Validates a project against its template and exports the knowledge | [synesis](https://github.com/synesis-lang/synesis) |
+| Coder | Method-guided AI extraction; agents drive it over MCP | [synesis-coder](https://github.com/synesis-lang/synesis-coder) |
+| Skill | The assistant: teaches the language and runs a project with you, in Claude or OpenCode | [synesis-skill](https://github.com/synesis-lang/synesis-skill) |
+| Graph | Materializes the knowledge in graph databases for queries, metrics and AI agents | [synesis-graph](https://github.com/synesis-lang/synesis-graph) |
+| **Explorer** ← you are here | VS Code extension: editing, validation, conceptual navigation, relation views | [synesis-vscode](https://github.com/synesis-lang/synesis-vscode) |
+| LSP | Language server: the compiler's diagnostics in any editor | [synesis-lsp](https://github.com/synesis-lang/synesis-lsp) |
+| Help | Offline language reference for people and agents | [synesis-help](https://github.com/synesis-lang/synesis-help) |
+| Zotero | Sources, highlights and notes enter the project | [zotero-synesis-export](https://github.com/synesis-lang/zotero-synesis-export) |
+
+Website: [synesis-lang.org](https://synesis-lang.org) · Documentation: [English](https://synesis-lang.org/en/) · [Português](https://synesis-lang.org/pt/) · Examples: [case-studies](https://github.com/synesis-lang/case-studies)
 
 ---
 
