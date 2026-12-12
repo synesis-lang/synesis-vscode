@@ -1,7 +1,7 @@
 {
   "name": "synesis",
   "displayName": "Synesis",
-  "description": "Knowledge Engineering in VS Code: Official LSP client for Synesis.",
+  "description": "Edit, validate and explore Synesis knowledge bases: the compiler's diagnostics as you type, tree views and relation graphs.",
   "version": "0.17.0",
   "publisher": "synesis-lang",
   "author": "Christian Maciel De Britto",
